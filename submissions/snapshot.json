@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T08:52:52Z",
+  "generated_at": "2026-12-16T08:56:30Z",
   "installation_id": "4b362233-5f51-483c-8892-021b7cc2c8bf",
   "integrity_flags": [],
-  "log_head_hash": "61f1f4066a6507018b3881aeb98515e2545f13b15ee6116bd839324ae2035c1d",
-  "log_head_seq": 64,
-  "previous_commit": "5510bb96df26934a0b54a837f763d592faf53d1c",
-  "previous_snapshot_hash": "e2523c203e7f535a4b9dea41eb31ae265b2b51def531a587dda0c28a465ac080",
+  "log_head_hash": "9f007e1b4821cce808f895b4b336e16a032bc09f3ae61269e3d6e34964a8b471",
+  "log_head_seq": 76,
+  "previous_commit": "c2afd3d54d4a9614e782d0a40ed4f09637d6e6ca",
+  "previous_snapshot_hash": "cfbb61ba829f989f182407eee40c53bf6e87601a57b62a894dbc784397b891d9",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "42333241-9d18-48cf-bb48-f6e1b66e6da9",
+  "snapshot_id": "f81c117f-9130-4edc-9aaf-f1d2657e62dc",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -31,6 +31,10 @@
       {
         "earned_at": "2026-12-16T07:27:57Z",
         "id": "independent_thinker"
+      },
+      {
+        "earned_at": "2026-12-16T08:53:25Z",
+        "id": "first_mastery"
       }
     ],
     "modules": [
@@ -339,7 +343,7 @@
           },
           {
             "activity_id": "m3-real-life",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -358,7 +362,10 @@
         ],
         "activities_passed": 9,
         "activities_total": 12,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 7000,
+          "score": 6000
+        },
         "module_id": "m3-stack-queue"
       },
       {
@@ -650,7 +657,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 220
+    "xp_total": 224
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
